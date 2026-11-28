@@ -3,59 +3,235 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Toltec Fire Protection | Fire Sprinkler &amp; Fire Alarm | Irvine, CA</title>
-<meta name="description" content="Toltec Fire Protection installs fire sprinkler and fire alarm systems for commercial construction across Southern California. CSLB #1148940. Irvine, CA.">
+<title>Toltec Fire Protection | Fire Sprinkler &amp; Fire Alarm Contractor | Irvine, CA</title>
+<meta name="description" content="Toltec Fire Protection is a California-licensed fire life safety contractor specializing in fire sprinkler and fire alarm design, installation, testing, and service. CSLB #1148940. Irvine, CA.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --red: #601402;
-    --flame: #a71f04;
-    --silver: #c4c6c8;
-    --ink: #231f20;
-    --paper: #f5f4f2;
+    --red: #601402; --red-deep: #3a0c01; --flame: #a71f04; --flame-bright: #c8300a;
+    --silver: #c4c6c8; --ink: #1c1a1a; --ink-soft: #3d3a3a; --paper: #f5f4f2; --white: #fff;
+    --max: 1120px;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; min-height: 100%; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: var(--paper);
-    background: radial-gradient(ellipse at top, #3a0c01 0%, var(--ink) 55%, #141213 100%);
-    display: flex; align-items: center; justify-content: center;
-    padding: 32px 16px;
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--white); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { margin: 0; line-height: 1.15; font-weight: 800; letter-spacing: -.01em; }
+  h2 { font-size: clamp(26px, 3.6vw, 36px); }
+  h2 .accent { color: var(--flame); }
+  .eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--flame); margin-bottom: 12px; }
+  p { margin: 0 0 16px; }
+  section { padding: 72px 0; }
+  @media (max-width: 720px) { section { padding: 52px 0; } }
+
+  /* Header */
+  header { position: sticky; top: 0; z-index: 10; background: rgba(28,26,26,.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,.08); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: 14px; }
+  .brand img { width: 40px; height: 40px; }
+  .nav-links { display: flex; gap: 22px; align-items: center; }
+  .nav-links a { color: var(--silver); text-decoration: none; font-size: 14px; font-weight: 600; }
+  .nav-links a:hover { color: var(--white); }
+  .nav .call { background: var(--flame); color: var(--white); padding: 9px 16px; border-radius: 6px; font-weight: 700; }
+  .nav .call:hover { background: var(--flame-bright); color: var(--white); }
+  @media (max-width: 720px) { .nav-links a:not(.call) { display: none; } .nav .call { white-space: nowrap; } }
+  @media (max-width: 480px) { .brand span { display: none; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, var(--red-deep) 0%, var(--red) 45%, #1a0603 100%); color: var(--white); padding: 0; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; min-height: 560px; }
+  .hero-copy { padding: 64px 0; }
+  .hero h1 { font-size: clamp(34px, 5.2vw, 58px); text-transform: uppercase; }
+  .hero h1 span { display: block; }
+  .hero .sub { font-size: clamp(17px, 2vw, 21px); color: var(--silver); margin: 18px 0 30px; font-weight: 500; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 14px 22px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 15px; }
+  .btn-primary { background: var(--white); color: var(--red); }
+  .btn-primary:hover { background: var(--paper); }
+  .btn-ghost { border: 2px solid rgba(255,255,255,.55); color: var(--white); }
+  .btn-ghost:hover { border-color: var(--white); }
+  .hero-art { position: relative; justify-self: end; width: 100%; max-width: 440px; }
+  .hero-art img.photo { border-radius: 16px; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+  .hero-art img.badge { position: absolute; left: -48px; bottom: -36px; width: 170px; height: 170px; filter: drop-shadow(0 12px 24px rgba(0,0,0,.55)); }
+  @media (max-width: 860px) {
+    .hero .wrap { grid-template-columns: 1fr; min-height: 0; }
+    .hero-copy { padding: 48px 0 20px; }
+    .hero-art { justify-self: center; max-width: 360px; margin-bottom: 64px; }
+    .hero-art img.badge { left: -16px; bottom: -40px; width: 130px; height: 130px; }
   }
-  main { max-width: 640px; width: 100%; text-align: center; }
-  .logo { width: min(280px, 70vw); height: auto; filter: drop-shadow(0 12px 28px rgba(0,0,0,.55)); }
-  h1 { margin: 28px 0 6px; font-size: clamp(26px, 5vw, 38px); letter-spacing: .04em; text-transform: uppercase; font-weight: 800; }
-  .tag { margin: 0; color: var(--silver); font-size: clamp(15px, 2.6vw, 18px); letter-spacing: .18em; text-transform: uppercase; }
-  .rule { width: 72px; height: 3px; background: var(--flame); margin: 26px auto; border: 0; }
-  .note { font-size: 17px; line-height: 1.55; color: #ddd; margin: 0 0 30px; }
-  .card {
-    background: rgba(255,255,255,.06); border: 1px solid rgba(196,198,200,.22);
-    border-radius: 14px; padding: 22px 20px; display: grid; gap: 14px; text-align: left;
-  }
-  .row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: baseline; font-size: 16px; }
-  .row span:first-child { color: var(--silver); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
-  .row a { color: var(--paper); text-decoration: none; border-bottom: 1px solid rgba(196,198,200,.4); }
-  .row a:hover { border-bottom-color: var(--flame); }
-  footer { margin-top: 28px; font-size: 13px; color: #9a9a9a; line-height: 1.6; }
-  @media (max-width: 420px) { .row { grid-template-columns: 1fr; gap: 2px; } }
+
+  /* Intro */
+  .intro { background: var(--paper); }
+  .intro .wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: start; }
+  .intro p { font-size: 17px; color: var(--ink-soft); }
+  .stat-list { display: grid; gap: 14px; }
+  .stat { background: var(--white); border-left: 4px solid var(--flame); padding: 16px 18px; border-radius: 0 10px 10px 0; box-shadow: 0 6px 20px rgba(0,0,0,.05); }
+  .stat strong { display: block; font-size: 15px; margin-bottom: 4px; }
+  .stat span { font-size: 14px; color: var(--ink-soft); }
+  @media (max-width: 860px) { .intro .wrap { grid-template-columns: 1fr; gap: 28px; } }
+
+  /* Services */
+  .services .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
+  .svc { border: 1px solid #e6e3e0; border-radius: 12px; padding: 22px 20px; background: var(--white); transition: transform .15s ease, box-shadow .15s ease; }
+  .svc:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0,0,0,.08); }
+  .svc .num { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 6px; background: var(--red); color: var(--white); font-weight: 800; font-size: 13px; margin-bottom: 14px; }
+  .svc h3 { font-size: 16px; margin-bottom: 8px; }
+  .svc p { font-size: 14px; color: var(--ink-soft); margin: 0; }
+  @media (max-width: 980px) { .services .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .services .grid { grid-template-columns: 1fr; } }
+
+  /* Why */
+  .why { position: relative; color: var(--white); background: var(--ink) url("assets/photo-alarm.jpg") center/cover no-repeat; }
+  .why::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(28,26,26,.96) 0%, rgba(58,12,1,.9) 60%, rgba(28,26,26,.85) 100%); }
+  .why .wrap { position: relative; }
+  .why .lead { font-size: clamp(18px, 2.2vw, 22px); color: var(--silver); max-width: 680px; margin: 14px 0 36px; font-weight: 500; }
+  .why .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .why h3 { font-size: 17px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; color: var(--white); }
+  .why h3::before { content: ""; display: block; width: 36px; height: 3px; background: var(--flame-bright); margin-bottom: 14px; }
+  .why p { color: #d9d7d5; font-size: 15px; margin: 0; }
+  @media (max-width: 860px) { .why .grid { grid-template-columns: 1fr; gap: 22px; } }
+
+  /* Licenses */
+  .licenses { background: var(--paper); padding: 34px 0; border-top: 1px solid #e6e3e0; }
+  .licenses .wrap { display: flex; flex-wrap: wrap; gap: 14px 36px; align-items: center; justify-content: center; }
+  .licenses .label { font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--flame); }
+  .licenses .item { font-weight: 600; font-size: 15px; color: var(--ink-soft); }
+
+  /* Contact */
+  .contact .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .contact h2 { margin-bottom: 10px; }
+  .contact .big { font-size: clamp(28px, 4vw, 42px); font-weight: 800; color: var(--red); text-decoration: none; display: inline-block; margin: 6px 0 18px; }
+  .contact .big:hover { color: var(--flame); }
+  .details { display: grid; gap: 18px; }
+  .details div { display: grid; grid-template-columns: 90px 1fr; gap: 12px; align-items: baseline; font-size: 16px; }
+  .details div span:first-child { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--flame); }
+  .details a { color: var(--ink); text-decoration: none; border-bottom: 1px solid #d0cdca; }
+  .details a:hover { border-bottom-color: var(--flame); }
+  @media (max-width: 860px) { .contact .wrap { grid-template-columns: 1fr; gap: 28px; } }
+  @media (max-width: 420px) { .details div { grid-template-columns: 1fr; gap: 2px; } }
+
+  footer { background: var(--ink); color: #9d9a98; padding: 26px 0; font-size: 13px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; }
+  footer a { color: #cfccc9; text-decoration: none; }
 </style>
 </head>
 <body>
-<main>
-  <img class="logo" src="assets/toltec-logo.svg" alt="Toltec Fire Protection" width="280" height="280">
-  <h1>Toltec Fire Protection</h1>
-  <p class="tag">Fire Sprinkler &middot; Fire Alarm</p>
-  <hr class="rule">
-  <p class="note">Our new website is under construction.<br>In the meantime, we are one call away.</p>
-  <section class="card" aria-label="Contact">
-    <div class="row"><span>Office</span><span>18023 Sky Park Circle, Suite F<br>Irvine, CA 92614</span></div>
-    <div class="row"><span>Phone</span><span><a href="tel:+19499925740">(949) 992-5740</a><br><a href="tel:+19492479642">(949) 247-9642</a></span></div>
-    <div class="row"><span>Email</span><span><a href="mailto:info@toltecfire.com">info@toltecfire.com</a></span></div>
-    <div class="row"><span>License</span><span>CSLB #1148940 &middot; C-16 / C-10 / B</span></div>
-  </section>
-  <footer>Toltec Systems LLC dba Toltec Fire Protection &middot; Irvine, California</footer>
-</main>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="assets/toltec-logo.svg" alt="Toltec Fire Protection" width="40" height="40"><span>Toltec Fire Protection</span></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why Toltec</a>
+      <a href="#contact">Contact</a>
+      <a class="call" href="tel:+19499925740">(949) 992-5740</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow" style="color:#f0a48a">Fire Sprinkler &middot; Fire Alarm &middot; Southern California</span>
+      <h1><span>Legacy Expertise.</span><span>Modern Precision.</span></h1>
+      <p class="sub">Built on experience. Driven by performance. A California-licensed fire life safety contractor delivering code-compliant sprinkler and alarm systems from concept through final acceptance.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="tel:+19499925740">Call (949) 992-5740</a>
+        <a class="btn btn-ghost" href="#contact">Request a Bid</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="photo" src="assets/photo-sprinkler.jpg" alt="Technician installing a fire sprinkler head" width="750" height="900">
+      <img class="badge" src="assets/toltec-logo.svg" alt="Toltec Fire Protection" width="170" height="170">
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Who We Are</span>
+      <h2><span class="accent">Smart</span> Design. <span class="accent">Seamless</span> Installation.</h2>
+      <p style="margin-top:18px">Toltec Fire Protection is a California-licensed fire life safety contractor specializing in fire sprinkler and fire alarm systems engineered to meet today&rsquo;s evolving codes and project demands.</p>
+      <p>We collaborate with owners, architects, engineers, and AHJs to deliver constructible, code-compliant systems from concept through final acceptance, without unnecessary delays.</p>
+      <p>From new construction to modernization and phased campus upgrades, we align life safety, operational needs, budgets, and current IBC, CBC, NFPA, and local requirements to keep your project moving forward.</p>
+    </div>
+    <div class="stat-list">
+      <div class="stat"><strong>Fire Sprinkler</strong><span>Design, installation, and acceptance testing for new construction and tenant improvements.</span></div>
+      <div class="stat"><strong>Fire Alarm</strong><span>Design, installation, programming, and commissioning of addressable systems.</span></div>
+      <div class="stat"><strong>One Contractor, Both Trades</strong><span>Sprinkler and alarm scopes coordinated under one roof, one point of contact.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <span class="eyebrow">What We Do</span>
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="svc"><span class="num">1</span><h3>Fire Sprinkler Design &amp; Installation</h3><p>New construction and tenant improvements, from hydraulic calculations and shop drawings through final acceptance.</p></div>
+      <div class="svc"><span class="num">2</span><h3>Fire Alarm Design, Programming &amp; Commissioning</h3><p>Addressable systems designed, installed, programmed, and commissioned to the approved sequence of operations.</p></div>
+      <div class="svc"><span class="num">3</span><h3>3D Coordination &amp; Clash Detection</h3><p>AutoSPRINK and AlarmCAD models coordinated with structure and MEP before anything is hung in the field.</p></div>
+      <div class="svc"><span class="num">4</span><h3>Code Analysis &amp; AHJ Support</h3><p>IBC, CBC, and NFPA analysis, plan-check responses, and inspections with the local fire authority.</p></div>
+      <div class="svc"><span class="num">5</span><h3>Design-Build &amp; Design-Assist</h3><p>Early pricing and constructability input while the budget and drawings are still taking shape.</p></div>
+      <div class="svc"><span class="num">6</span><h3>Modernization &amp; Campus Upgrades</h3><p>Phased replacement of aging systems in occupied buildings, schools, and campuses.</p></div>
+      <div class="svc"><span class="num">7</span><h3>Testing, Inspection &amp; Certification</h3><p>Acceptance testing and periodic inspections with documentation your AHJ will accept.</p></div>
+      <div class="svc"><span class="num">8</span><h3>Ongoing Service &amp; Maintenance</h3><p>Repairs, impairment response, and maintenance after turnover.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#f0a48a">What Sets Us Apart</span>
+    <h2>We treat every project like lives depend on it.</h2>
+    <p class="lead">Because they do. We build it right, stand behind our work, and protect every property as if it were our own.</p>
+    <div class="grid">
+      <div><h3>Professional Execution</h3><p>Clear communication, disciplined coordination, and organized project management from submittal to final inspection.</p></div>
+      <div><h3>Precision Planning</h3><p>Using AutoSPRINK and AlarmCAD, we identify conflicts early, streamline installation, and reduce costly change orders.</p></div>
+      <div><h3>Built for Final Approval</h3><p>Your Certificate of Occupancy and TCO aren&rsquo;t just milestones, they&rsquo;re the mission. We move with urgency and precision to get you across the finish line without delays.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="licenses">
+  <div class="wrap">
+    <span class="label">Licenses &amp; Certifications</span>
+    <span class="item">CSLB License #1148940</span>
+    <span class="item">Class B &middot; C-10 &middot; C-16</span>
+    <span class="item">DIR 2000017824</span>
+    <span class="item">Manufacturer Certified</span>
+  </div>
+</div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Partner With a Team That Delivers</span>
+      <h2>Call to start planning today.</h2>
+      <a class="big" href="tel:+19499925740">(949) 992-5740</a>
+      <p style="color:var(--ink-soft)">Send us your plans and we will turn around a scope and proposal. Prefer paper? <a href="assets/Toltec-Fire-Protection-Flyer.pdf">Download our one-page flyer (PDF)</a>.</p>
+    </div>
+    <div class="details">
+      <div><span>Phone</span><span><a href="tel:+19499925740">(949) 992-5740</a><br><a href="tel:+19492479642">(949) 247-9642</a></span></div>
+      <div><span>Email</span><span><a href="mailto:info@toltecfire.com">info@toltecfire.com</a></span></div>
+      <div><span>Office</span><span>18023 Sky Park Circle, Suite F<br>Irvine, CA 92614</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Toltec Fire Protection &middot; Irvine, California</span>
+    <span>CSLB #1148940 &middot; <a href="mailto:info@toltecfire.com">info@toltecfire.com</a></span>
+  </div>
+</footer>
+
 </body>
 </html>
